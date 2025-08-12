@@ -1,0 +1,40 @@
+#qrDiv {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    z-index: 9999;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#qrDiv .notFound {
+    background: red;
+}
+
+#qrDiv .found {
+    background: rgb(3, 88, 3);
+}
+
+#qrDiv button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#qrDiv span {
+    font-size: 16px;
+    word-break: break-all;
+}
+
+#qrDiv a {
+    color: white;
+    text-decoration: underline;
+}
